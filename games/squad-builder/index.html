@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Squad Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="squad-container">
+        <aside class="sidebar">
+            <a href="../../index.html" class="back-link">← Back to Hub</a>
+            <h2>Filter Characters</h2>
+            
+            <div id="filter-group" class="filters"></div>
+            
+            <div class="stats">
+                <p>Selected: <span id="selected-count">0</span> / 5</p>
+            </div>
+            
+            <button id="clear-btn" class="action-btn secondary-btn">Clear Squad</button>
+        </aside>
+
+        <main class="main-workspace">
+            <header>
+                <h1>Anime Squad Builder</h1>
+                <p>Select up to 5 members to build your ultimate crew!</p>
+            </header>
+
+            <section class="roster-section">
+                <h2>Available Characters</h2>
+                <div id="character-roster" class="card-grid"></div>
+            </section>
+
+            <section class="squad-section">
+                <h2>Your Squad</h2>
+                <div id="squad-slots" class="squad-slots">
+                    </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="squad.js"></script>
+</body>
+</html>

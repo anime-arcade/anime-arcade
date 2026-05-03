@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Smash or Pass</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <aside class="sidebar">
+            <a href="../../index.html" class="back-link">← Back to Hub</a>
+            <h2>Session Stats</h2>
+            <div class="stats-group">
+                <p>Total Reviewed: <span id="count">0</span></p>
+                <p>Passes: <span id="pass-count">0</span></p>
+                <p>Smashes: <span id="smash-count">0</span></p>
+            </div>
+            <h2>Your Favorites</h2>
+            <ul id="favorites-list" class="favorites-list">
+                </ul>
+            <button id="reset-session-btn" class="action-btn secondary-btn">Restart Game</button>
+        </aside>
+
+        <main class="main-workspace">
+            <header>
+                <h1>Anime Smash or Pass</h1>
+                <p>Swipe or choose below!</p>
+            </header>
+
+            <div class="card-workspace">
+                <div class="card-box" id="card-box">
+                    <div class="character-card" id="char-card">
+                        <div class="card-inner">
+                            <h2 id="char-name">Character Name</h2>
+                            <p id="char-category" class="category-tag">Category</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="pass-btn" class="control-btn pass-btn">Pass</button>
+                <button id="smash-btn" class="control-btn smash-btn">Smash</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

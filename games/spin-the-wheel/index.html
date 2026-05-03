@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Piece Spin the Wheel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- Sidebar with Controls -->
+        <aside class="controls-sidebar">
+            <a href="../../index.html" class="back-link">← Back to Hub</a>
+            <h2>Filter Characters</h2>
+            
+            <!-- Checkboxes will be auto-generated here by JS -->
+            <div id="category-filters" class="filters-group"></div>
+
+            <h2>Add Custom Names</h2>
+            <textarea id="custom-names" placeholder="Enter custom names here...&#10;One name per line."></textarea>
+            
+            <div class="stats">
+                <p>Characters active on wheel: <span id="pool-count">0</span></p>
+            </div>
+        </aside>
+
+        <!-- Main Wheel Area -->
+        <main class="wheel-area">
+            <div class="current-pointer-text" id="active-pointer-text">Select categories to begin</div>
+            
+            <div class="wheel-box">
+                <div class="pointer">▼</div>
+                <canvas id="wheelCanvas" width="500" height="500"></canvas>
+            </div>
+
+            <button id="spin-btn" disabled>SPIN!</button>
+        </main>
+    </div>
+
+    <!-- Winner Pop-up Modal -->
+    <div class="modal" id="winner-modal">
+        <div class="modal-content">
+            <h3>Winner!</h3>
+            <h1 id="winner-name">Character Name</h1>
+            <button id="close-modal">Close</button>
+        </div>
+    </div>
+
+    <script src="wheel.js"></script>
+</body>
+</html>

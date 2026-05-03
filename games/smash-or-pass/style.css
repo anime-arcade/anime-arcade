@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #0b0c10;
+    color: #c5c6c7;
+    height: 100vh;
+    display: flex;
+    overflow: hidden;
+}
+
+.game-container {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+}
+
+/* Sidebar styling */
+.sidebar {
+    width: 320px;
+    background-color: #1f2833;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-right: 2px solid #45f3ff33;
+    overflow-y: auto;
+}
+
+.back-link {
+    color: #45f3ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+h2 {
+    font-size: 1.2rem;
+    color: #ffffff;
+    border-bottom: 1px solid #444;
+    padding-bottom: 5px;
+}
+
+.stats-group p {
+    font-size: 1.1rem;
+    color: #45f3ff;
+    margin-bottom: 8px;
+}
+
+.favorites-list {
+    list-style: none;
+    max-height: 220px;
+    overflow-y: auto;
+    padding-right: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.favorites-list li {
+    background: #0b0c10;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    color: #ffffff;
+    border-left: 3px solid #00e676;
+}
+
+.action-btn {
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.secondary-btn {
+    background-color: #ff0055;
+    color: #fff;
+    margin-top: auto;
+}
+
+.secondary-btn:hover {
+    background-color: #c20041;
+}
+
+/* Main workspace styling */
+.main-workspace {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+}
+
+header {
+    text-align: center;
+}
+
+header h1 {
+    color: #ffffff;
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #888;
+}
+
+/* Card view */
+.card-workspace {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    perspective: 1000px;
+    height: 320px;
+    width: 100%;
+}
+
+.card-box {
+    width: 280px;
+    height: 380px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.character-card {
+    width: 100%;
+    height: 100%;
+    background-color: #1f2833;
+    border: 3px solid #45f3ff;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(69, 243, 255, 0.2);
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), border-color 0.3s;
+}
+
+.character-card:hover {
+    transform: scale(1.03);
+}
+
+.card-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.character-card h2 {
+    font-size: 1.8rem;
+    color: #ffffff;
+    border-bottom: none;
+}
+
+.category-tag {
+    background-color: #45f3ff;
+    color: #0b0c10;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    display: inline-block;
+}
+
+/* Button section */
+.controls {
+    display: flex;
+    gap: 30px;
+}
+
+.control-btn {
+    width: 120px;
+    padding: 15px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.2s, filter 0.2s;
+}
+
+.control-btn:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.1);
+}
+
+.pass-btn {
+    background-color: #ff0055;
+    color: white;
+}
+
+.smash-btn {
+    background-color: #00e676;
+    color: #0b0c10;
+}

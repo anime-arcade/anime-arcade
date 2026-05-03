@@ -1,0 +1,10 @@
+anime-arcade/
+├── index.html
+├── characters.json
+├── style.css
+├── script.js
+└── games/
+    └── spin-the-wheel/
+        ├── index.html
+        ├── style.css
+        └── wheel.js
